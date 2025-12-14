@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/RiverSense/static/css/main.1d4f3838.css",
+    "main.js": "/RiverSense/static/js/main.d4f86a1f.js",
+    "static/media/image2.jpg": "/RiverSense/static/media/image2.70801021d43351befc30.jpg",
+    "static/media/image3.jpg": "/RiverSense/static/media/image3.abea1649b8fd41b2e66f.jpg",
+    "static/media/image4.jpg": "/RiverSense/static/media/image4.b3a9dbaf3a05ef916762.jpg",
+    "static/media/image5.jpg": "/RiverSense/static/media/image5.f33959a63f6087d78bfb.jpg",
+    "static/media/image1.jpg": "/RiverSense/static/media/image1.165313884a908e96978b.jpg",
+    "static/media/image6.jpg": "/RiverSense/static/media/image6.7750b8d34f4ee684bfab.jpg",
+    "index.html": "/RiverSense/index.html",
+    "main.1d4f3838.css.map": "/RiverSense/static/css/main.1d4f3838.css.map",
+    "main.d4f86a1f.js.map": "/RiverSense/static/js/main.d4f86a1f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1d4f3838.css",
+    "static/js/main.d4f86a1f.js"
+  ]
+}
