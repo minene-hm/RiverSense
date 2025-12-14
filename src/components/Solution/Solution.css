@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+.impact-section {
+  padding: 5rem 2rem;
+  background: #ffffff;
+  font-family: 'Poppins', sans-serif;
+}
+
+.impact-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.impact-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.impact-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #1a365d;
+  margin-bottom: 1rem;
+  letter-spacing: -0.5px;
+}
+
+.impact-subtitle {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.2rem;
+  color: #64748b;
+  max-width: 500px;
+  margin: 0 auto;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+.impact-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.impact-image-left,
+.impact-image-right {
+  width: 90%;
+}
+
+.image-container {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  height: 400px;
+}
+
+.impact-image {
+  width: 90%;
+  height: 90%;
+
+}
+
+.image-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.image-description {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0;
+  max-width: 90%;
+}
+
+.image-badge {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: #0ea5e9;
+  color: white;
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+@media (max-width: 1200px) {
+  .impact-content {
+    gap: 2rem;
+  }
+  
+  .image-container {
+    height: 450px;
+  }
+}
+
+@media (max-width: 992px) {
+  .impact-content {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  .image-container {
+    height: 400px;
+  }
+  
+  .impact-title {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .impact-section {
+    padding: 4rem 1.5rem;
+  }
+  
+  .impact-title {
+    font-size: 2.2rem;
+  }
+  
+  .image-container {
+    height: 350px;
+  }
+  
+  .image-overlay {
+    padding: 2rem;
+  }
+  
+  .image-title {
+    font-size: 1.6rem;
+  }
+  
+  .image-description {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .impact-section {
+    padding: 3rem 1rem;
+  }
+  
+  .impact-title {
+    font-size: 2rem;
+  }
+  
+  .impact-subtitle {
+    font-size: 1.1rem;
+  }
+  
+  .image-container {
+    height: 300px;
+    border-radius: 15px;
+  }
+  
+  .image-overlay {
+    padding: 1.5rem;
+  }
+  
+  .image-title {
+    font-size: 1.4rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .image-description {
+    font-size: 0.95rem;
+  }
+}

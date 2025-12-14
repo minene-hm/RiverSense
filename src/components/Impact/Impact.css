@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+.impact-section {
+  padding: 5rem 2rem;
+  background: #ffffff;
+  font-family: 'Poppins', sans-serif;
+}
+
+.impact-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.impact-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.impact-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #000;
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.5px;
+}
+
+.impact-subtitle {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.1rem;
+  color: #666;
+  max-width: 500px;
+  margin: 0 auto;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  margin-bottom: 3rem;
+  padding: 0 1rem;
+}
+
+.metric-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 2rem 1.5rem;
+  position: relative;
+}
+
+.metric-item:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  right: -1rem;
+  top: 20%;
+  height: 60%;
+  width: 1px;
+  background: linear-gradient(to bottom, transparent, #e2e8f0, transparent);
+}
+
+.metric-icon-wrapper {
+  margin-bottom: 1.25rem;
+  position: relative;
+}
+
+.metric-icon {
+  font-size: 2.2rem;
+  color: #64748b;
+  opacity: 0.9;
+  transition: all 0.3s ease;
+}
+
+.metric-item:hover .metric-icon {
+  color: #0ea5e9;
+  transform: translateY(-2px);
+}
+
+.metric-content {
+  width: 100%;
+}
+
+.metric-number {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 0.5rem;
+  line-height: 1;
+  letter-spacing: -0.5px;
+}
+
+.metric-label {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.95rem;
+  color: #64748b;
+  line-height: 1.4;
+  font-weight: 400;
+}
+
+.impact-description {
+  max-width: 600px;
+  margin: 0 auto;
+  padding-top: 3rem;
+  border-top: 1px solid #f1f5f9;
+}
+
+.impact-description p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.1rem;
+  color: #475569;
+  line-height: 1.6;
+  text-align: center;
+  font-weight: 300;
+}
+
+@media (max-width: 992px) {
+  .metrics-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem;
+  }
+  
+  .metric-item:not(:last-child)::after {
+    display: none;
+  }
+  
+  .metric-item:nth-child(2n)::after {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .impact-section {
+    padding: 4rem 1.5rem;
+  }
+  
+  .impact-title {
+    font-size: 2rem;
+  }
+  
+  .metric-item {
+    padding: 1.75rem 1rem;
+  }
+  
+  .metric-number {
+    font-size: 2.2rem;
+  }
+  
+  .metric-icon {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .metrics-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .impact-title {
+    font-size: 1.8rem;
+  }
+  
+  .impact-subtitle {
+    font-size: 1rem;
+  }
+  
+  .metric-item {
+    padding: 2rem 1.5rem;
+    border-bottom: 1px solid #f1f5f9;
+  }
+  
+  .metric-item:last-child {
+    border-bottom: none;
+  }
+  
+  .impact-description {
+    padding-top: 2rem;
+  }
+  
+  .impact-description p {
+    font-size: 1rem;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.metric-item {
+  animation: fadeInUp 0.6s ease forwards;
+  animation-delay: calc(var(--item-index) * 0.1s);
+  opacity: 0;
+}
